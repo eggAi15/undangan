@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#dbe7f6"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="50%" y="46%" text-anchor="middle" dominant-baseline="middle"
+ font-family="Georgia,serif" font-size="86" fill="#5a7391" letter-spacing="6">S &amp; H</text>
+<text x="50%" y="60%" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#7e97ba" letter-spacing="10">13 · 06 · 2026</text></svg>
